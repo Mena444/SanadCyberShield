@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>تسجيل الدخول | سَنَد</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+  <header class="bar">
+    <div class="wrap">
+      <a class="logo" href="../index.html"></a>
+      <a class="btn sm alt" href="../index.html">الرئيسية</a>
+    </div>
+  </header>
+
+  <main class="wrap center">
+    <form class="card form" id="login">
+      <h2>تسجيل الدخول</h2>
+
+      <label>البريد الإلكتروني</label>
+      <input type="email" id="email" required dir="ltr">
+
+      <label>كلمة المرور</label>
+      <input type="password" id="password" required dir="ltr">
+
+      <label class="ck">
+        <input type="checkbox" id="privacy"> أوافق على سياسة الخصوصية
+      </label>
+
+      <details>
+        <summary>سياسة الخصوصية</summary>
+        <p class="note">نجمع البيانات التي تدخلها في النموذج لتقديم المساعدة. هذه نسخة تجريبية تحفظ البيانات في متصفحك فقط.</p>
+      </details>
+
+      <button class="btn w">سجّل دخول</button>
+      <p class="error" id="error"></p>
+      <p class="note">ليس لديك حساب؟ <a href="register.html">إنشاء حساب</a></p>
+
+      <details>
+        <summary>حسابات تجريبية</summary>
+        <p class="note" dir="ltr">
+          demo@sanad.ps / demo1234<br>
+          admin@sanad.demo / admin1234
+        </p>
+      </details>
+    </form>
+  </main>
+
+  <script src="../assets/js/store.js"></script>
+  <script src="../assets/js/common.js"></script>
+  <script src="../assets/js/login.js"></script>
+</body>
+
+</html>
