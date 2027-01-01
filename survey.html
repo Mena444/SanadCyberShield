@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <script src="assets/js/data.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>الأسئلة | سَنَد السيبراني</title>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/survey.css">
+</head>
+
+<body>
+    <header>
+        <a class="logo" href="index.html"><img src="assets/logo.svg" alt=""> سَنَد السيبراني</a>
+        <nav><a href="index.html">الرئيسية</a><a href="severity.html">اطلبي مساعدة</a><a
+                href="my-reports.html">بلاغاتي</a><span class="user">اسم الحساب</span></nav>
+    </header>
+
+    <main>
+        <ol class="steps">
+            <li>✓ إرشادات</li>
+            <li>✓ الخطورة</li>
+            <li class="now">٣ الأسئلة</li>
+            <li>٤ الرسايل</li>
+        </ol>
+        <h1>خبّرينا شو صار</h1>
+
+        <div class="layout">
+            <form>
+                <fieldset>
+                    <legend>نوع المشكلة</legend>
+                    <label class="chip"><input type="radio" name="type" value="ابتزاز"
+                            checked><span>ابتزاز</span></label>
+                    <label class="chip"><input type="radio" name="type" value="اختراق حساب"><span>اختراق
+                            حساب</span></label>
+                    <label class="chip"><input type="radio" name="type" value="رابط تصيّد"><span>رابط
+                            تصيّد</span></label>
+                    <label class="chip"><input type="radio" name="type" value="أخرى"><span>أخرى</span></label>
+                </fieldset>
+
+                <label>وين صار؟
+                    <select id="where">
+                        <option>إنستغرام</option>
+                        <option>فيسبوك</option>
+                        <option>واتساب</option>
+                        <option>تيليجرام</option>
+                        <option>غير هيك</option>
+                    </select>
+                </label>
+                <label>متى صار؟
+                    <select id="when">
+                        <option>اليوم</option>
+                        <option>امبارح</option>
+                        <option>هالأسبوع</option>
+                        <option>من زمان</option>
+                    </select>
+                </label>
+                <label>شو صار بالتفصيل؟
+                    <textarea id="details" rows="4" required placeholder="اكتبي اللي صار معك"></textarea>
+                </label>
+                <button class="send">أرسلي البلاغ ←</button>
+            </form>
+
+            <aside>
+                <div class="box">
+                    <h3>ليش هالأسئلة؟</h3>
+                    <ul>
+                        <li>١. عشان المشرفة تفهم الحالة من أول مرة.</li>
+                        <li>٢. ما بنطلب صور ولا ملفات.</li>
+                        <li>٣. لا تكتبي كلمات سر ولا أكواد تحقق.</li>
+                    </ul>
+                </div>
+                <p class="box">ما في إجابة غلط: إذا ما عرفتي تجاوبي، اكتبي «ما بعرف».</p>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <a href="#">صفحتنا على إنستغرام</a>
+        <a href="#">صفحتنا على فيسبوك</a>
+        <p>© 2026 سَنَد السيبراني · جميع حقوق النشر محفوظة</p>
+    </footer>
+
+    <script src="assets/js/survey.js"></script>
+</body>
+
+</html>

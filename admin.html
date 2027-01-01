@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>لوحة المشرفات | سَنَد السيبراني</title>
+    <link rel="stylesheet" href="assets/css/admin.css">
+    <script src="assets/js/data.js"></script>
+</head>
+
+<body>
+    <header><img src="assets/logo.svg" alt=""> سَنَد السيبراني · بوابة المشرفات</header>
+    <main>
+        <h1>لوحة المشرفات</h1>
+        <div class="stats" id="stats"></div>
+
+        <div class="card">
+            <h2>البلاغات</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>النوع</th>
+                        <th>الخطورة</th>
+                        <th>التاريخ</th>
+                        <th>الحالة</th>
+                    </tr>
+                </thead>
+                <tbody id="rows"></tbody>
+            </table>
+        </div>
+
+        <div class="cols">
+            <section class="card">
+                <h2>تفاصيل البلاغ</h2>
+                <dl id="info">اضغطي على بلاغ من الجدول.</dl>
+            </section>
+            <section class="card">
+                <h2>الرسايل مع المبلّغة</h2>
+                <div id="chat"></div>
+                <form id="send" hidden>
+                    <input id="text" placeholder="اكتبي ردك للمبلّغة" aria-label="الرد" required>
+                    <button>إرسال الرد</button>
+                </form>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <a href="#">صفحتنا على إنستغرام</a>
+        <a href="#">صفحتنا على فيسبوك</a>
+        <p>© 2026 سَنَد السيبراني · جميع حقوق النشر محفوظة</p>
+    </footer>
+    <script src="assets/js/admin.js"></script>
+</body>
+
+</html>
