@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>الرسايل | سَنَد السيبراني</title>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/chat.css">
+    <script src="assets/js/data.js"></script>
+</head>
+
+<body>
+    <header>
+        <a class="logo" href="index.html"><img src="assets/logo.svg" alt=""> سَنَد السيبراني</a>
+        <nav><a href="index.html">الرئيسية</a><a href="severity.html">اطلبي مساعدة</a><a
+                href="my-reports.html">بلاغاتي</a><span class="user">اسم الحساب</span></nav>
+    </header>
+
+    <main>
+        <ol class="steps">
+            <li>✓ إرشادات</li>
+            <li>✓ الخطورة</li>
+            <li>✓ الأسئلة</li>
+            <li class="now">٤ الرسايل</li>
+        </ol>
+        <h1>محادثتك مع المشرفة</h1>
+
+        <div class="bar">
+            <span>بلاغك</span>
+            <span><span class="status" id="status">تم التوصيل</span></span>
+        </div>
+        <div class="space">
+            <div id="chat" aria-live="polite"></div>
+        </div>
+        <form id="send">
+            <input id="text" placeholder="اكتبي ردك هنا" aria-label="اكتبي ردك هنا" required>
+            <button>إرسال</button>
+        </form>
+        <button type="button" id="solved" hidden>هل انحلّت المشكلة؟ اضغطي إذا انحلّت ✓</button>
+
+        <p class="note">لا تشاركي كلمة السر ولا أكواد التحقق مع أي حد، حتى لو قال إنه من الدعم.</p>
+
+        <div class="new">
+            <div>
+                <strong>صار معك شي تاني؟ أرسلي بلاغ جديد</strong>
+                <p>بلاغك القديم بيضل محفوظ.</p>
+            </div>
+            <a href="severity.html">إرسال بلاغ جديد ←</a>
+        </div>
+    </main>
+
+    <footer>
+        <a href="#">صفحتنا على إنستغرام</a>
+        <a href="#">صفحتنا على فيسبوك</a>
+        <p>© 2026 سَنَد السيبراني · جميع حقوق النشر محفوظة</p>
+    </footer>
+
+    <script src="assets/js/chat.js"></script>
+</body>
+
+</html>
